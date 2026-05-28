@@ -1,0 +1,393 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000001000000000000A00 /* PowerHungryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000002000000000000A00 /* PowerHungryApp.swift */; };
+		A1000003000000000000A00 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000004000000000000A00 /* ContentView.swift */; };
+		A1000005000000000000A00 /* PowerHungryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000006000000000000A00 /* PowerHungryListView.swift */; };
+		A1000007000000000000A00 /* EnergyRankingRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000008000000000000A00 /* EnergyRankingRow.swift */; };
+		A1000009000000000000A00 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000A000000000000A00 /* ControlPanelView.swift */; };
+		A100000B000000000000A00 /* AppDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000C000000000000A00 /* AppDetailView.swift */; };
+		A100000D000000000000A00 /* AppEnergyData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000E000000000000A00 /* AppEnergyData.swift */; };
+		A100000F000000000000A00 /* PowerMetricsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000010000000000000A00 /* PowerMetricsService.swift */; };
+		A1000011000000000000A00 /* AppMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000012000000000000A00 /* AppMetadataService.swift */; };
+		A1000013000000000000A00 /* EnergyRankingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000014000000000000A00 /* EnergyRankingManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1000002000000000000A00 /* PowerHungryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerHungryApp.swift; sourceTree = "<group>"; };
+		A1000004000000000000A00 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1000006000000000000A00 /* PowerHungryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerHungryListView.swift; sourceTree = "<group>"; };
+		A1000008000000000000A00 /* EnergyRankingRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergyRankingRow.swift; sourceTree = "<group>"; };
+		A100000A000000000000A00 /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
+		A100000C000000000000A00 /* AppDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDetailView.swift; sourceTree = "<group>"; };
+		A100000E000000000000A00 /* AppEnergyData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnergyData.swift; sourceTree = "<group>"; };
+		A1000010000000000000A00 /* PowerMetricsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerMetricsService.swift; sourceTree = "<group>"; };
+		A1000012000000000000A00 /* AppMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMetadataService.swift; sourceTree = "<group>"; };
+		A1000014000000000000A00 /* EnergyRankingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergyRankingManager.swift; sourceTree = "<group>"; };
+		A1000016000000000000A00 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1000017000000000000A00 /* PowerHungry.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PowerHungry.entitlements; sourceTree = "<group>"; };
+		A1000018000000000000A00 /* PowerHungry.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PowerHungry.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1000019000000000000A00 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A100001A000000000000A00 = {
+			isa = PBXGroup;
+			children = (
+				A100001B000000000000A00 /* PowerHungry */,
+				A100001C000000000000A00 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A100001B000000000000A00 /* PowerHungry */ = {
+			isa = PBXGroup;
+			children = (
+				A100001D000000000000A00 /* Models */,
+				A100001E000000000000A00 /* Services */,
+				A100001F000000000000A00 /* Views */,
+				A1000002000000000000A00 /* PowerHungryApp.swift */,
+				A1000020000000000000A00 /* Resources */,
+			);
+			path = PowerHungry;
+			sourceTree = "<group>";
+		};
+		A100001D000000000000A00 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A100000E000000000000A00 /* AppEnergyData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A100001E000000000000A00 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A1000010000000000000A00 /* PowerMetricsService.swift */,
+				A1000012000000000000A00 /* AppMetadataService.swift */,
+				A1000014000000000000A00 /* EnergyRankingManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A100001F000000000000A00 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000004000000000000A00 /* ContentView.swift */,
+				A1000006000000000000A00 /* PowerHungryListView.swift */,
+				A1000008000000000000A00 /* EnergyRankingRow.swift */,
+				A100000A000000000000A00 /* ControlPanelView.swift */,
+				A100000C000000000000A00 /* AppDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A1000020000000000000A00 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A1000016000000000000A00 /* Info.plist */,
+				A1000017000000000000A00 /* PowerHungry.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A100001C000000000000A00 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1000018000000000000A00 /* PowerHungry.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1000021000000000000A00 /* PowerHungry */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000024000000000000A00 /* Build configuration list for PBXNativeTarget "PowerHungry" */;
+			buildPhases = (
+				A1000022000000000000A00 /* Sources */,
+				A1000019000000000000A00 /* Frameworks */,
+				A1000023000000000000A00 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PowerHungry;
+			productName = PowerHungry;
+			productReference = A1000018000000000000A00 /* PowerHungry.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000025000000000000A00 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					A1000021000000000000A00 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1000026000000000000A00 /* Build configuration list for PBXProject "PowerHungry" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				zh-Hans,
+			);
+			mainGroup = A100001A000000000000A00;
+			productRefGroup = A100001C000000000000A00 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1000021000000000000A00 /* PowerHungry */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1000023000000000000A00 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1000022000000000000A00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001000000000000A00 /* PowerHungryApp.swift in Sources */,
+				A1000003000000000000A00 /* ContentView.swift in Sources */,
+				A1000005000000000000A00 /* PowerHungryListView.swift in Sources */,
+				A1000007000000000000A00 /* EnergyRankingRow.swift in Sources */,
+				A1000009000000000000A00 /* ControlPanelView.swift in Sources */,
+				A100000B000000000000A00 /* AppDetailView.swift in Sources */,
+				A100000D000000000000A00 /* AppEnergyData.swift in Sources */,
+				A100000F000000000000A00 /* PowerMetricsService.swift in Sources */,
+				A1000011000000000000A00 /* AppMetadataService.swift in Sources */,
+				A1000013000000000000A00 /* EnergyRankingManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000027000000000000A00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000028000000000000A00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		A1000029000000000000A00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_ENTITLEMENTS = PowerHungry/Resources/PowerHungry.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PowerHungry/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "耗电凶手榜";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.powerhungry.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A100002A000000000000A00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_ENTITLEMENTS = PowerHungry/Resources/PowerHungry.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PowerHungry/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "耗电凶手榜";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.powerhungry.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1000026000000000000A00 /* Build configuration list for PBXProject "PowerHungry" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000027000000000000A00 /* Debug */,
+				A1000028000000000000A00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000024000000000000A00 /* Build configuration list for PBXNativeTarget "PowerHungry" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000029000000000000A00 /* Debug */,
+				A100002A000000000000A00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1000025000000000000A00 /* Project object */;
+}
